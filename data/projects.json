@@ -372,6 +372,30 @@
       ],
       "model": "",
       "pdf": "media/p/catalogo-artesano/doc-mwu7ha09-catalogo-artesano-4.pdf"
+    },
+    {
+      "title": "Pocillo Prueba",
+      "category": "Modelado 3D",
+      "brand": "",
+      "kind": "",
+      "summary": "",
+      "objective": "",
+      "role": "",
+      "result": "",
+      "duration": "",
+      "tools": "",
+      "format": "",
+      "id": "pocillo-prueba",
+      "cover": "",
+      "thumb": "media/p/pocillo-prueba/thumb-mx5jwu4y-miniatura-3d.jpg",
+      "video": "",
+      "portrait": false,
+      "images": [],
+      "skills": [
+        "3D en Blender"
+      ],
+      "model": "media/p/pocillo-prueba/model-mx5jwu1d-pocillo.glb",
+      "pdf": ""
     }
   ]
 }
